@@ -1,6 +1,6 @@
 cask "reviewly" do
-  version "1.1.8"
-  sha256 "b4324a2da9215ea7e8d725b10b85b62c5a007cb35edd97ae045a92611d85912f"
+  version "1.3.0"
+  sha256 "529ff970d3f520745d810723385353c4a25a688b405f6d36fc1626060ec2f62b"
 
   url "https://github.com/volnei/reviewly/releases/download/v#{version}/Reviewly-#{version}-macos.dmg"
   name "Reviewly"
